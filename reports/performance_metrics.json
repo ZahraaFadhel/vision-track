@@ -1,0 +1,8 @@
+{
+  "average_fps_per_stream": 40.51009998068328,
+  "average_latency_ms": 13.529777526855469,
+  "last_updated": "2026-02-16 20:22:54",
+  "detection_precision": 0.9267681838884388,
+  "detection_recall": 0.8234346846056761,
+  "f1_score": 0.8720509844202873
+}

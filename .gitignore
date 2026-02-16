@@ -1,0 +1,11 @@
+__pycache__/
+ex00/
+data/
+logs/
+*.pyc
+yolo26n.pt
+yolov8n.pt
+.ipynb_checkpoints
+data/coco_dataset
+runs
+*.pt

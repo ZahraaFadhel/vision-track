@@ -1,0 +1,14 @@
+ultralytics
+supervision
+streamlit
+opencv-python-headless
+torch
+numpy
+pandas
+onnx
+onnxruntime
+tqdm
+matplotlib
+jupyter
+ipykernel
+nbformat

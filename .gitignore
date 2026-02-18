@@ -9,3 +9,12 @@ yolov8n.pt
 data/coco_dataset
 runs
 *.pt
+*.onnx
+*.h5
+*.ckpt
+*.weights
+
+# Demo videos and large media files  
+reports/demo_results/
+*.mov
+*.mp4

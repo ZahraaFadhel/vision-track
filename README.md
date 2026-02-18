@@ -1,17 +1,17 @@
-# VisionTrack 🎯
+# VisionTrack 
 
 **VisionTrack** is an advanced real-time computer vision system for person detection, tracking, and counting across multiple video streams. Built with **YOLOv8** for detection and **ByteTrack** (via supervision library) for tracking, it provides an interactive **Streamlit** web interface for monitoring and analytics.
 
-## ✨ Key Features
+## Key Features
 
-- **🎥 Multi-Stream Processing**: Handle 1-4 concurrent video streams simultaneously
-- **🔍 Real-time Person Detection**: High-performance YOLOv8 models (nano/small/medium/large)
-- **🎯 Object Tracking**: ByteTrack integration for persistent ID tracking across frames
-- **📊 ROI Counting**: Independent counting lines per stream with top/bottom area statistics
-- **⚡ GPU Acceleration**: CUDA and Apple Silicon (MPS) support for optimal performance
-- **📦 Model Quantization**: ONNX INT8 quantization (72% size reduction)
-- **📈 Performance Monitoring**: Real-time FPS, latency, and detection metrics
-- **💾 Data Export**: JSON export of performance metrics and tracking statistics
+- **Multi-Stream Processing**: Handle 1-4 concurrent video streams simultaneously
+- **Real-time Person Detection**: High-performance YOLOv8 models (nano/small/medium/large)
+- **Object Tracking**: ByteTrack integration for persistent ID tracking across frames
+- **ROI Counting**: Independent counting lines per stream with top/bottom area statistics
+- **GPU Acceleration**: CUDA and Apple Silicon (MPS) support for optimal performance
+- **Model Quantization**: ONNX INT8 quantization (72% size reduction)
+- **Performance Monitoring**: Real-time FPS, latency, and detection metrics
+- **Data Export**: JSON export of performance metrics and tracking statistics
 
 ## 🎬 Sample Videos
 
@@ -21,14 +21,14 @@ The project includes two sample videos for testing:
 
 Both are located in `data/raw_videos/` and ready to use.
 
-## 📋 Requirements
+## Requirements
 
 - **Python**: 3.8 or higher
 - **GPU**: Optional but recommended (NVIDIA CUDA or Apple Silicon)
 - **RAM**: 8GB minimum, 16GB recommended
 - **OS**: Windows 10+, macOS 10.15+, Ubuntu 20.04+
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the Repository
 
@@ -58,7 +58,7 @@ streamlit run app.py
 
 The app will open automatically in your browser at `http://localhost:8501`
 
-## 🎮 Using the Application
+## Using the Application
 
 ### Configuration Panel (Sidebar)
 
@@ -79,19 +79,19 @@ The app will open automatically in your browser at `http://localhost:8501`
 
 ### Main Interface Tabs
 
-**📹 Live Streams:**
+**Live Streams:**
 - Real-time video display with bounding boxes and IDs
 - FPS and latency metrics overlay
 - Top/Bottom area person counts
 - Currently visible vs. total unique persons
 
-**📊 Metrics Dashboard:**
+**Metrics Dashboard:**
 - Session performance summary
 - Validation metrics (Precision, Recall, F1)
 - Per-stream statistics
 - Export metrics to JSON
 
-**ℹ️ Information:**
+**Information:**
 - Project overview
 - Usage instructions
 - Feature documentation
@@ -102,7 +102,7 @@ The app will open automatically in your browser at `http://localhost:8501`
 - **⏸️ Stop Streams**: Pause processing (maintains state)
 - **🔄 Reset Counters**: Clear all tracking and counting data
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 vision-track/
@@ -227,7 +227,7 @@ Select via the sidebar dropdown.
 - Verify file isn't corrupted
 - Ensure video codec is supported by OpenCV
 
-## 📚 Documentation
+## Documentation
 
 For detailed documentation, see the `docs/` folder:
 
@@ -237,30 +237,3 @@ For detailed documentation, see the `docs/` folder:
 - **[RESULTS.md](docs/RESULTS.md)** - Detailed performance analysis
 - **[IMPLEMENTATION.md](docs/IMPLEMENTATION.md)** - Implementation details
 - **[TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md)** - Design rationale
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 🙏 Acknowledgments
-
-- **Ultralytics** for YOLOv8
-- **Roboflow** for the supervision library
-- **COCO Dataset** for training data
-- **Streamlit** for the web framework
-
-## 📧 Contact
-
-For questions or issues, please open a GitHub issue or contact the development team.
-
----
-
-**Built with ❤️ using YOLOv8, ByteTrack, and Streamlit**

@@ -295,8 +295,16 @@ def main():
     
     num_streams = st.sidebar.number_input("Number of Streams", min_value=1, max_value=4, value=1)
     
-    # ROI settings
-    roi_position = st.sidebar.slider("ROI Line Position", 0.0, 1.0, 0.5, 0.05)
+    # ROI settings (per-stream)
+    st.sidebar.subheader("ROI Configuration")
+    roi_positions = {}
+    for i in range(num_streams):
+        roi_positions[i] = st.sidebar.slider(
+            f"Stream {i+1} ROI Line Position",
+            0.0, 1.0, 0.5, 0.05,
+            key=f"roi_position_{i}",
+            help=f"Vertical position of counting line for Stream {i+1} (0.0=top, 1.0=bottom)"
+        )
     
     # Main content area
     tab1, tab2, tab3 = st.tabs(["📹 Live Streams", "📊 Metrics", "ℹ️ Info"])
@@ -452,7 +460,7 @@ def main():
                                 True,
                                 True,
                                 True,
-                                roi_position
+                                roi_positions.get(stream_id, 0.5)
                             )
                             
                             # Convert BGR to RGB for Streamlit
